@@ -1,0 +1,12 @@
+اهم الاوامر في git 
+
+1. git init
+2. git status
+3. git add 
+   git commit -m    "" 
+
+4. git log 
+5. checkout (code)
+
+6. git rm --cached (امس الملف الذي تريد استبعاده من  قيت)
+ملف (.gitignore)
