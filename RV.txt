@@ -6,9 +6,15 @@
    git commit -m    "" 
 
 4. git log 
-5. checkout (code)
+5. git checkout #الانتفال بين الفروع داخل المشروع 
 
 6. git rm --cached (امس الملف الذي تريد استبعاده من  قيت)
 ملف (.gitignore)
 
 
+git diff           # يوضح الفروق بين الملفات قبل و بعد التعديل 
+git diff --staged  # التغييرات المضافة 
+
+git branch  #معرفه الفروع
+
+#لا تنسى اوامر push من GitHub
